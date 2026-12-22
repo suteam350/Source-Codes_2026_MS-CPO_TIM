@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "MS-CPO: A Physics-Guided Multi-Strategy Crested Porcupine Optimizer for Multi-Target Magnetic Localization"
+type: software
+authors:
+  - family-names: "Lin"
+    given-names: "Jianpu"
+  - family-names: "Huo"
+    given-names: "Xiaodong"
+  - family-names: "Lv"
+    given-names: "Bowen"
+  - family-names: "Li"
+    given-names: "Yiwei"
+  - family-names: "Lin"
+    given-names: "Zhixian"
+  - family-names: "Su"
+    given-names: "Shijian"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/suteam350/Source-Codes_2026_MS-CPO_TIM"
+date-released: "2026-12-21"
+keywords:
+  - magnetic localization
+  - multi-target tracking
+  - magnetic dipole
+  - metaheuristic optimization
+  - crested porcupine optimizer
+preferred-citation:
+  type: article
+  title: "MS-CPO: A Physics-Guided Multi-Strategy Crested Porcupine Optimizer for Multi-Target Magnetic Localization"
+  authors:
+    - family-names: "Lin"
+      given-names: "Jianpu"
+    - family-names: "Huo"
+      given-names: "Xiaodong"
+    - family-names: "Lv"
+      given-names: "Bowen"
+    - family-names: "Li"
+      given-names: "Yiwei"
+    - family-names: "Lin"
+      given-names: "Zhixian"
+    - family-names: "Su"
+      given-names: "Shijian"
+  journal: "IEEE Transactions on Instrumentation and Measurement"
+  year: 2026
+  doi: "10.1109/TIM.2026.3764625"
