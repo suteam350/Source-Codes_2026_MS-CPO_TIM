@@ -72,4 +72,5 @@ by the objective function; no approximate grid spacing is imposed on them.
 
 ## License
 
-CC BY 4.0, see `../LICENSE`.
+The measured datasets in this directory are released under CC BY 4.0 (see the
+License section of the repository README.md).
