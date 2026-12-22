@@ -9,8 +9,8 @@ This repository accompanies the paper:
 
 It is the **minimal code-and-data release** for the proposed MS-CPO method.
 It contains the optimizer, the utilities needed to run it on the measured
-problem, all 40 measured configurations used in the paper, and one full
-single-configuration demo.
+problem, all 40 measured configurations used in the paper, and a demo that
+runs the optimizer on the measured configurations.
 
 ## Scope of this release
 
@@ -140,7 +140,7 @@ repetition if you compare a run against the paper's protocol.
 ├── CITATION.cff
 ├── THIRD_PARTY_NOTICES.md
 ├── LICENSE
-└── .gitignore
+
 ```
 
 `data/README.md` documents the measurement format, 50-row batch-averaging
