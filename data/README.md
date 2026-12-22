@@ -12,36 +12,19 @@ of the paper.
 | `ground_truth.csv` | Reference pose of the three magnets in each configuration |
 | `sensor_positions.csv` | Calibrated 3-D position of the 25 sensors (metres) |
 
-Labels of the 40 configurations, in the same order as the paper:
+## Configuration labels
 
-```
-1001 1002 1003 1004 1005 1006 1007 1008
-601 602 603 604 605 606 607 608
-801 802 803 804 805 806 807 808
-531 532 533 534 535 536 537 538
-731 732 733 734 735 736 737 738
-```
+The 40 configurations cover five target heights with eight configurations per
+height. Each label has the form `<height><index>`, where `<height>` is the
+common target height `Z` of that configuration in millimetres (53, 60, 73, 80
+or 100) and `<index>` runs from 1 to 8 within each height group, in the same
+order as the paper:
 
-Each label is `<height><index>`: the height is the common target height `Z`
-of that configuration in millimetres (53, 60, 73, 80 or 100), and the index
-runs from 1 to 8 within each height group in the paper's configuration order.
-The original acquisition labels and the new labels are related as follows:
-
-| Original | New | Original | New | Original | New | Original | New |
-|---|---|---|---|---|---|---|---|
-| `100114` | `1001` | `10011` | `1002` | `10091` | `1003` | `1007` | `1004` |
-| `1008` | `1005` | `10071` | `1006` | `1001015` | `1007` | `10072` | `1008` |
-| `605` | `601` | `607` | `602` | `608` | `603` | `609` | `604` |
-| `6106` | `605` | `611` | `606` | `612` | `607` | `613` | `608` |
-| `80821` | `801` | `8072` | `802` | `8084` | `803` | `8018` | `804` |
-| `8075` | `805` | `813` | `806` | `80831` | `807` | `815` | `808` |
-| `536` | `531` | `5381` | `532` | `534` | `533` | `539` | `534` |
-| `5310` | `535` | `5311` | `536` | `53132` | `537` | `531` | `538` |
-| `74113` | `731` | `742` | `732` | `739` | `733` | `74124` | `734` |
-| `740` | `735` | `7411` | `736` | `74116` | `737` | `74117` | `738` |
-
-Only the labels and file names were changed; the measurement contents are
-byte-identical to the original acquisitions.
+    Z = 100 mm:  1001 1002 1003 1004 1005 1006 1007 1008
+    Z = 60 mm:   601 602 603 604 605 606 607 608
+    Z = 80 mm:   801 802 803 804 805 806 807 808
+    Z = 53 mm:   531 532 533 534 535 536 537 538
+    Z = 73 mm:   731 732 733 734 735 736 737 738
 
 ## Measurement file format
 
@@ -68,9 +51,7 @@ averaged. This reproduces the processing used for the reported results.
 
 `ground_truth.csv` has one row per configuration:
 
-```
-label, x1_m, y1_m, z1_m, mx1, my1, mz1, x2_m, y2_m, z2_m, mx2, my2, mz2, x3_m, y3_m, z3_m, mx3, my3, mz3
-```
+    label, x1_m, y1_m, z1_m, mx1, my1, mz1, x2_m, y2_m, z2_m, mx2, my2, mz2, x3_m, y3_m, z3_m, mx3, my3, mz3
 
 Positions are in metres. Moment vectors are reference directions: most are
 axis-aligned unit vectors, and all are normalized before scoring. The 40
@@ -96,3 +77,4 @@ by the objective function; no approximate grid spacing is imposed on them.
 
 The measured datasets in this directory are released under CC BY 4.0 (see the
 License section of the repository `README.md`).
+
